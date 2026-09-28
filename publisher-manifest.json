@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "62eb3ddc99454c5626125ed1",
+  "owner": "kkhyjvctj",
+  "repo": "page-0054c912b390500a173e1244",
+  "title": "365VPN",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0054c912b390500a173e1244",
+      "a": "365VPN",
+      "b": "",
+      "entity": "365VPN",
+      "brand": "365VPN",
+      "separator": "",
+      "path": "index.html",
+      "hash": "03555633351aadbb53dfff713d989cb0b8c059dc8b30aa0a5d4f76f757a6e50d",
+      "content": {
+        "keyword1": "365VPN",
+        "keyword2": "",
+        "primary_entity": "365VPN",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "365VPN 提供专业VPN网络加速服务，多种套餐供选择，支持设备连接和流媒体解锁。访问官网获取官方客户端下载。",
+          "AI_DESCRIPTION": "365VPN 提供专业VPN网络加速服务，多种套餐供选择，支持设备连接和流媒体解锁。访问官网获取官方客户端下载。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n    \n    \n    \n    \n    \n    \n    \n    <style>\n        body {\n            margin: 0;\n            padding: 0;\n            background-color: #FAF8F0;\n            color: #2C3E50;\n            font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n        }\n        header {\n            background-color: #2E7D32;\n            color: white;\n            padding: 1rem 0;\n            position: sticky;\n            top: 0;\n            z-index: 10;\n        }\n        .nav {\n            max-width: 800px;\n            margin: 0 auto;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 0 1rem;\n        }\n        .logo {\n            font-size: 1.5rem;\n            font-weight: bold;\n        }\n        main {\n            max-width: 800px;\n            margin: 0 auto;\n            padding: 2rem 1rem;\n        }\n        h1 {\n            color: #2E7D32;\n            font-size: 2.5rem;\n            margin-bottom: 1rem;\n        }\n        h2 {\n            color: #2E7D32;\n            font-size: 1.8rem;\n            margin: 2rem 0 1rem;\n        }\n        .intro {\n            background: white;\n            padding: 2rem;\n            border-radius: 8px;\n            margin-bottom: 2rem;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.1);\n        }\n        .steps {\n            display: flex;\n            flex-direction: column;\n            gap: 1.5rem;\n        }\n        .step {\n            background: white;\n            padding: 1.5rem;\n            border-radius: 8px;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.1);\n            display: flex;\n            gap: 1rem;\n        }\n        .step-number {\n            background: #2E7D32;\n            color: white;\n            width: 2rem;\n            height: 2rem;\n            border-radius: 50%;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            font-weight: bold;\n        }\n        .plans {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n        .plan-card {\n            background: white;\n            border-radius: 8px;\n            padding: 1.5rem;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.1);\n        }\n        .plan-card.featured {\n            border: 2px solid #2E7D32;\n            position: relative;\n        }\n        .plan-card.featured::before {\n            content: \"推荐\";\n            position: absolute;\n            top: -10px;\n            right: 20px;\n            background: #2E7D32;\n            color: white;\n            padding: 0.25rem 0.75rem;\n            border-radius: 20px;\n            font-size: 0.8rem;\n        }\n        .plan-name {\n            font-size: 1.25rem;\n            font-weight: bold;\n            color: #2E7D32;\n            margin-bottom: 0.5rem;\n        }\n        .plan-price {\n            font-size: 1.5rem;\n            font-weight: bold;\n            margin: 0.5rem 0;\n        }\n        .plan-annual {\n            color: #666;\n            font-size: 0.9rem;\n        }\n        .features {\n            list-style: none;\n            padding: 0;\n            margin: 1rem 0;\n        }\n        .features li {\n            padding: 0.25rem 0;\n            display: flex;\n            align-items: flex-start;\n        }\n        .features li::before {\n            content: \"✓\";\n            color: #2E7D32;\n            margin-right: 0.5rem;\n        }\n        details {\n            background: white;\n            margin: 1rem 0;\n            border-radius: 8px;\n            overflow: hidden;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.1);\n        }\n        summary {\n            padding: 1rem;\n            font-weight: bold;\n            cursor: pointer;\n            background: #F0F7F0;\n        }\n        summary:hover {\n            background: #E8F0E8;\n        }\n        .answer {\n            padding: 1rem;\n            background: #FAF8F0;\n        }\n        footer {\n            background: #2E7D32;\n            color: white;\n            text-align: center;\n            padding: 2rem;\n        }\n        .footer-content {\n            max-width: 800px;\n            margin: 0 auto;\n        }\n        @media (max-width: 600px) {\n            .nav {\n                flex-direction: column;\n                align-items: flex-start;\n            }\n            h1 {\n                font-size: 2rem;\n            }\n        }\n    </style>\n\n\n    <header>\n        <div class=\"nav\">\n            <div class=\"logo\">365VPN</div>\n            <nav>\n                <a href=\"#intro\">首页</a>\n                <a href=\"#steps\">步骤</a>\n                <a href=\"#plans\">套餐</a>\n                <a href=\"#faq\">FAQ</a>\n            </nav>\n        </div>\n    </header>\n    <main>\n        <h1>365VPN</h1>\n        <section id=\"intro\" class=\"intro\">\n            <p>365VPN 是一款专业的VPN机场网络加速器，提供稳定高速的节点连接，帮助用户突破网络限制，畅享全球流媒体内容和隐私保护。无论您是个人用户还是企业团队，我们的套餐都能满足您的需求。</p>\n            <p>支持多设备在线，解锁Netflix、YouTube等主流平台，提供7x24客服支持。立即访问官网下载客户端订阅。</p>\n        </section>\n        <section id=\"steps\">\n            <h2>快速使用步骤</h2>\n            <div class=\"steps\">\n                <div class=\"step\">\n                    <div class=\"step-number\">1</div>\n                    <div>\n                        <h3>选择适合的套餐</h3>\n                        <p>根据您的使用场景和流量需求，选择基础版、旗舰版或团队版。</p>\n                    </div>\n                </div>\n                <div class=\"step\">\n                    <div class=\"step-number\">2</div>\n                    <div>\n                        <h3>访问官网下载客户端</h3>\n                        <p>登录官网，点击对应操作系统的下载按钮获取最新客户端。</p>\n                    </div>\n                </div>\n                <div class=\"step\">\n                    <div class=\"step-number\">3</div>\n                    <div>\n                        <h3>安装配置账号</h3>\n                        <p>安装后注册或登录您的365VPN账号，完成初始设置。</p>\n                    </div>\n                </div>\n                <div class=\"step\">\n                    <div class=\"step-number\">4</div>\n                    <div>\n                        <h3>连接高速节点</h3>\n                        <p>选择附近的节点，享受极速加速和稳定连接。</p>\n                    </div>\n                </div>\n            </div>\n        </section>\n        <section id=\"plans\">\n            <h2>选择您的套餐</h2>\n            {{PLANS_HTML}}\n        </section>\n        <section id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>如何选择365VPN套餐？</summary>\n                <div class=\"answer\">\n                    基础版适合个人日常使用，旗舰版适合游戏玩家和需要高流量用户，团队版适合企业团队和多设备使用。\n                </div>\n            </details>\n            <details>\n                <summary>365VPN支持哪些设备？</summary>\n                <div class=\"answer\">\n                    支持Windows、Mac、Android、iOS等多种主流操作系统和设备。\n                </div>\n            </details>\n            <details>\n                <summary>如何解锁流媒体平台？</summary>\n                <div class=\"answer\">\n                    旗舰版和团队版提供全节点原生流媒体解锁，支持Netflix、Disney+、YouTube等热门平台。\n                </div>\n            </details>\n            <details>\n                <summary>节点稳定性如何？</summary>\n                <div class=\"answer\">\n                    我们的节点池经过严格测试，提供99.9% uptime，确保连接稳定可靠。\n                </div>\n            </details>\n            <details>\n                <summary>售后服务支持吗？</summary>\n                <div class=\"answer\">\n                    旗舰版及以上套餐提供7x24优先工单支持，专业团队24小时在线为您解决问题。\n                </div>\n            </details>\n        </section>\n    </main>\n    <footer>\n        <div class=\"footer-content\">\n            {{CLIENTS_HTML}}\n            <p>© 2024 365VPN 所有权利保留 | <a href=\"#\">隐私政策</a> | <a href=\"#\">使用条款</a></p>\n        </div>\n    </footer>\n\n",
+          "hash": "519012eb39dc31e04cd3af7b886884b15a014652aae0488efec74739cf75fc5d",
+          "seo": {
+            "title": "365VPN - 稳定VPN加速器 | 高速节点 | 官网下载",
+            "keywords": "365VPN, VPN, 机场, 订阅, 加速器, 客户端下载, VPN加速",
+            "description": "365VPN 提供专业VPN网络加速服务，多种套餐供选择，支持设备连接和流媒体解锁。访问官网获取官方客户端下载。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "u87rl.cn",
+    "host": "c.u87rl.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "u87rl.cn",
+      "url": "https://u87rl.cn/",
+      "label": "xip",
+      "apex": "u87rl.cn",
+      "kind": null,
+      "identity": "dhbwbpdpjq/page-04f990744aa53a08bc7ae416"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "6dcafa438cc1302a093be8b2c98e4140639034a87762e6fbdf02bae8ee1cc13e",
+    "sitemap.xml": "38bd441c289d9905c3b27b3418bb0b10e3c4ef38391ce0519c7713a8dc4bbdf2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "34fdbf7aeeb005512616592d9a91ecbb0b4490db9b2cb675f28bd65acfc61b26",
+    "robots.txt": "9955677a115132a13fa40986dfbe02e5ed52b7b0d92035ca34e4fdc7ccef0e01",
+    "9e3fed01a803ebf13baa6a77666c45bd.txt": "73916193b529cf5173d2aaea626cb1513ffabc71f460d25139cc917ead0d4f5e"
+  },
+  "revision": "e801aa6c57b4445321a63e679274698acd7a9630ea5590a53655ed70c1bd54b0"
+}
